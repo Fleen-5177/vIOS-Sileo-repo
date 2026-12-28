@@ -1,0 +1,74 @@
+{
+  "name": "vIOS Test Repo",
+  "url": "https://YOUR_GITHUB_USERNAME.github.io/vIOS-repo/",
+  "description": "Test Sileo repository for vIOS tweaks, ready for GitHub Pages.",
+  "descriptionRu": "Тестовый репозиторий Sileo для твиков vIOS, готовый к загрузке на GitHub Pages.",
+  "icon": "shippingbox",
+  "accent": "#ff9f0a",
+  "featured": {
+    "hero": "com.example.customcarrier",
+    "hot": [
+      "com.example.cleardock"
+    ]
+  },
+  "packages": [
+    {
+      "id": "com.example.customcarrier",
+      "name": "Custom Carrier",
+      "nameRu": "Свой оператор",
+      "version": "1.2.0",
+      "author": "vIOS Test Repo",
+      "icon": "antenna.radiowaves.left.and.right",
+      "accent": "#30b0c7",
+      "description": "Replaces the carrier name in Control Center with your own text.",
+      "descriptionRu": "Заменяет название оператора в Пункте управления на ваш текст.",
+      "changelog": "• Initial public release\n• Carrier text is applied live",
+      "changelogRu": "• Первый публичный выпуск\n• Текст оператора применяется сразу",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "effects": [
+        "customcarrier"
+      ],
+      "updatedAt": "2026-12-28T12:00:00",
+      "options": [
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Carrier Text",
+          "labelRu": "Текст оператора",
+          "default": "vIOS Test",
+          "placeholder": "vIOS Test",
+          "maxLength": 24,
+          "hint": "Shown instead of the carrier name in Control Center.",
+          "hintRu": "Отображается вместо названия оператора в Пункте управления."
+        }
+      ],
+      "size": 2393,
+      "deb": "debs/com.example.customcarrier_1.2.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.cleardock",
+      "name": "Clear Dock",
+      "nameRu": "Прозрачный док",
+      "version": "1.1.0",
+      "author": "vIOS Test Repo",
+      "icon": "rectangle.dock",
+      "accent": "#0a84ff",
+      "description": "Removes the glass background and shadow from the Home Screen dock.",
+      "descriptionRu": "Убирает стеклянный фон и тень у дока на домашнем экране.",
+      "changelog": "• Initial release",
+      "changelogRu": "• Первый выпуск",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "effects": [
+        "cleardock"
+      ],
+      "updatedAt": "2026-12-28T12:00:00",
+      "options": [],
+      "size": 1735,
+      "deb": "debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vIOS Test Repo</title>
+<style>
+  :root { color-scheme: light dark; --tint: #0a9c94; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px 18px 56px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f2f2f7; color: #111; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 30px; }
+  .lead { margin: 0 0 22px; color: #666; line-height: 1.5; }
+  .url { display: block; padding: 13px 15px; border-radius: 12px; background: #fff; border: 1px solid rgba(60,60,67,.18); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; color: var(--tint); overflow-wrap: anywhere; user-select: all; }
+  .hint { margin: 8px 0 28px; font-size: 13px; color: #666; }
+  .card { display: flex; gap: 14px; align-items: flex-start; padding: 14px; margin-bottom: 12px; border-radius: 16px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .icon { width: 46px; height: 46px; flex: 0 0 auto; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 20px; }
+  .card__main { min-width: 0; }
+  h2 { margin: 0 0 4px; font-size: 16px; }
+  h2 span { font-size: 12px; color: #888; font-weight: 500; }
+  p { margin: 0 0 6px; font-size: 13.5px; line-height: 1.45; color: #555; }
+  a { font-size: 12px; color: var(--tint); }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #fff; }
+    .url, .card { background: #1c1c1e; border-color: rgba(255,255,255,.12); }
+    .lead, .hint, p { color: #aaa; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>vIOS Test Repo</h1>
+  <p class="lead">Тестовый репозиторий Sileo для твиков vIOS, готовый к загрузке на GitHub Pages.</p>
+  <code class="url">https://Fleen-5177.github.io/vIOS-Sileo-repo/</code>
+  <p class="hint">Добавьте этот адрес в Sileo → «Источники» → «Изменить» → «Добавить репозиторий». Sileo загрузит <code>repo.json</code> и покажет пакеты ниже.</p>
+      <article class="card">
+        <div class="icon" style="background:#30b0c7">C</div>
+        <div class="card__main">
+          <h2>Custom Carrier <span>v1.2.0</span></h2>
+          <p>Заменяет название оператора в Пункте управления на ваш текст.</p>
+          <a href="debs/com.example.customcarrier_1.2.0_iphoneos-arm64.vdeb">com.example.customcarrier_1.2.0_iphoneos-arm64.vdeb</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="icon" style="background:#0a84ff">C</div>
+        <div class="card__main">
+          <h2>Clear Dock <span>v1.1.0</span></h2>
+          <p>Убирает стеклянный фон и тень у дока на домашнем экране.</p>
+          <a href="debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb">com.example.cleardock_1.1.0_iphoneos-arm64.vdeb</a>
+        </div>
+      </article>
+</main>
+</body>
+</html>

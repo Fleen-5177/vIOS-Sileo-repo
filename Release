@@ -1,0 +1,7 @@
+Origin: vIOS Test Repo
+Label: vIOS Test Repo
+Suite: stable
+Codename: vios
+Architectures: iphoneos-arm64
+Components: main
+Description: Test Sileo repository for vIOS tweaks
