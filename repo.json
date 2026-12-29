@@ -10,29 +10,33 @@
     "hot": [
       "com.example.cleardock",
       "com.example.jsclock",
-      "com.example.coverclock"
+      "com.example.coverclock",
+      "com.example.noiconlabels",
+      "com.example.hidehomebar",
+      "com.example.glowstatus",
+      "com.example.customtime",
+      "com.example.batterypercent",
+      "com.example.nightshift",
+      "com.example.iconradius",
+      "com.example.lockscreennote"
     ]
   },
   "packages": [
     {
       "id": "com.example.customcarrier",
       "name": "Custom Carrier",
-      "nameRu": "Свой оператор",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "author": "vIOS Test Repo",
       "icon": "antenna.radiowaves.left.and.right",
       "accent": "#30b0c7",
       "description": "Replaces the carrier name in Control Center with your own text.",
-      "descriptionRu": "Заменяет название оператора в Пункте управления на ваш текст.",
-      "changelog": "• Initial public release\n• Carrier text is applied live",
-      "changelogRu": "• Первый публичный выпуск\n• Текст оператора применяется сразу",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Carrier text is applied live and restored on removal",
       "depends": [
         "com.opa334.ellekit"
       ],
-      "effects": [
-        "customcarrier"
+      "targets": [
+        "com.apple.springboard"
       ],
-      "updatedAt": "2026-12-28T12:00:00",
       "options": [
         {
           "key": "text",
@@ -46,59 +50,62 @@
           "hintRu": "Отображается вместо названия оператора в Пункте управления."
         }
       ],
-      "size": 2393,
-      "deb": "debs/com.example.customcarrier_1.2.0_iphoneos-arm64.vdeb"
+      "hasScript": true,
+      "nameRu": "Свой оператор",
+      "descriptionRu": "Заменяет название оператора в Пункте управления на ваш текст.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Текст оператора применяется сразу и восстанавливается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "featured": true,
+      "size": 3786,
+      "deb": "debs/com.example.customcarrier_2.0.0_iphoneos-arm64.vdeb"
     },
     {
       "id": "com.example.cleardock",
       "name": "Clear Dock",
-      "nameRu": "Прозрачный док",
-      "version": "1.1.0",
+      "version": "2.0.0",
       "author": "vIOS Test Repo",
       "icon": "rectangle.dock",
       "accent": "#0a84ff",
       "description": "Removes the glass background and shadow from the Home Screen dock.",
-      "descriptionRu": "Убирает стеклянный фон и тень у дока на домашнем экране.",
-      "changelog": "• Initial release",
-      "changelogRu": "• Первый выпуск",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
       "depends": [
         "com.opa334.ellekit"
       ],
-      "effects": [
-        "cleardock"
+      "targets": [
+        "com.apple.springboard"
       ],
-      "updatedAt": "2026-12-28T12:00:00",
       "options": [],
-      "size": 1735,
-      "deb": "debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb"
+      "hasScript": true,
+      "nameRu": "Прозрачный док",
+      "descriptionRu": "Убирает стеклянный фон и тень у дока на домашнем экране.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 3016,
+      "deb": "debs/com.example.cleardock_2.0.0_iphoneos-arm64.vdeb"
     },
     {
       "id": "com.example.jsclock",
       "name": "JS Clock",
-      "nameRu": "JS-часы",
       "version": "1.0.0",
       "author": "vIOS Test Repo",
       "icon": "clock",
       "accent": "#5856d6",
       "description": "A pure JavaScript tweak: replaces the status bar clock with a custom format and time-zone offset.",
-      "descriptionRu": "Чистый JavaScript-твик: заменяет часы в строке состояния на свой формат и смещение часового пояса.",
-      "changelog": "• Initial release\n• No legacy effects — all logic lives in tweak.js",
-      "changelogRu": "• Первый выпуск\n• Без легаси-эффектов — вся логика в tweak.js",
+      "changelog": "• Initial release\n• Pure tweak.js package with select/number options",
       "depends": [
         "com.opa334.ellekit"
       ],
-      "effects": [],
       "targets": [
         "com.apple.springboard"
       ],
-      "updatedAt": "2026-12-29T12:00:00",
       "options": [
         {
           "key": "format",
           "type": "select",
           "label": "Clock format",
           "labelRu": "Формат часов",
-          "default": "HH:mm",
           "choices": [
             {
               "value": "HH:mm",
@@ -116,6 +123,7 @@
               "labelRu": "12ч · чч:мм AM/PM"
             }
           ],
+          "default": "HH:mm",
           "hint": "Updates every second in the status bar.",
           "hintRu": "Обновляется каждую секунду в строке состояния."
         },
@@ -132,30 +140,30 @@
           "hintRu": "Сдвиг часов относительно времени устройства."
         }
       ],
-      "size": 4406,
-      "deb": "debs/com.example.jsclock_1.0.0_iphoneos-arm64.vdeb",
-      "hasScript": true
+      "hasScript": true,
+      "nameRu": "JS-часы",
+      "descriptionRu": "Чистый JavaScript-твик: заменяет часы в строке состояния на свой формат и смещение часового пояса.",
+      "changelogRu": "• Первый выпуск\n• Чистый tweak.js с опциями select/number",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 4194,
+      "deb": "debs/com.example.jsclock_1.0.0_iphoneos-arm64.vdeb"
     },
     {
       "id": "com.example.coverclock",
       "name": "Cover Sheet Clock Color",
-      "nameRu": "Цвет часов Cover Sheet",
       "version": "1.0.0",
       "author": "vIOS Test Repo",
       "icon": "paintpalette",
       "accent": "#ff9f0a",
       "description": "Changes the color of the clock in the Cover Sheet to any CSS color you like.",
-      "descriptionRu": "Меняет цвет часов в Cover Sheet на любой CSS-цвет.",
       "changelog": "• Initial release\n• Any CSS color: hex, rgb(), hsl(), oklch(), named colors, var()",
-      "changelogRu": "• Первый выпуск\n• Любой CSS-цвет: hex, rgb(), hsl(), oklch(), имена, var()",
       "depends": [
         "com.opa334.ellekit"
       ],
       "targets": [
         "com.apple.springboard"
       ],
-      "effects": [],
-      "updatedAt": "2026-12-29T12:00:00",
       "options": [
         {
           "key": "color",
@@ -169,9 +177,271 @@
           "hintRu": "Любой CSS-цвет: #ffd60a, #f2d, rgb(255 214 10), hsl(48 100% 52%), oklch(0.86 0.17 92), gold, var(--tint)."
         }
       ],
-      "size": 5159,
-      "deb": "debs/com.example.coverclock_1.0.0_iphoneos-arm64.vdeb",
-      "hasScript": true
+      "hasScript": true,
+      "nameRu": "Цвет часов Cover Sheet",
+      "descriptionRu": "Меняет цвет часов в Cover Sheet на любой CSS-цвет.",
+      "changelogRu": "• Первый выпуск\n• Любой CSS-цвет: hex, rgb(), hsl(), oklch(), имена, var()",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 4962,
+      "deb": "debs/com.example.coverclock_1.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.noiconlabels",
+      "name": "No Icon Labels",
+      "version": "2.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "textformat",
+      "accent": "#8e8e93",
+      "description": "Hides app names under Home Screen icons.",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [],
+      "hasScript": true,
+      "nameRu": "Без подписей иконок",
+      "descriptionRu": "Скрывает названия приложений под иконками на домашнем экране.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 2350,
+      "deb": "debs/com.example.noiconlabels_2.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.hidehomebar",
+      "name": "Hide Home Bar",
+      "version": "2.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "rectangle.bottomthird.inset.filled",
+      "accent": "#5e5ce6",
+      "description": "Hides the Home indicator bar on the Home Screen and Lock Screen.",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [],
+      "hasScript": true,
+      "nameRu": "Скрыть полоску «Домой»",
+      "descriptionRu": "Скрывает полоску «Домой» на домашнем экране и экране блокировки.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 2556,
+      "deb": "debs/com.example.hidehomebar_2.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.glowstatus",
+      "name": "Glow Status Bar",
+      "version": "2.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "sparkles",
+      "accent": "#64d2ff",
+      "description": "Adds a soft glow around the status bar icons and text.",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [],
+      "hasScript": true,
+      "nameRu": "Свечение строки состояния",
+      "descriptionRu": "Добавляет мягкое свечение вокруг значков и текста строки состояния.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 2438,
+      "deb": "debs/com.example.glowstatus_2.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.customtime",
+      "name": "Custom Time",
+      "version": "2.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "clock.arrow.circlepath",
+      "accent": "#ff9f0a",
+      "description": "Formats the status bar clock with a custom pattern (HH, mm, ss).",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [
+        {
+          "key": "format",
+          "type": "text",
+          "label": "Time format",
+          "labelRu": "Формат времени",
+          "default": "HH:mm",
+          "placeholder": "HH:mm",
+          "maxLength": 32,
+          "hint": "Use HH (hours), mm (minutes) and ss (seconds).",
+          "hintRu": "Используйте HH (часы), mm (минуты) и ss (секунды)."
+        }
+      ],
+      "hasScript": true,
+      "nameRu": "Своё время",
+      "descriptionRu": "Форматирует часы в строке состояния по своему шаблону (HH, mm, ss).",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 3221,
+      "deb": "debs/com.example.customtime_2.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.batterypercent",
+      "name": "Battery Percent",
+      "version": "2.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "battery.100",
+      "accent": "#34c759",
+      "description": "Shows the battery percentage inside the status bar battery item.",
+      "changelog": "• Rewritten as a pure JavaScript tweak (tweak.js)\n• Works in the vIOS sandbox and is fully rolled back on removal",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [],
+      "hasScript": true,
+      "nameRu": "Заряд в процентах",
+      "descriptionRu": "Показывает заряд батареи в процентах вместо иконки в строке состояния.",
+      "changelogRu": "• Переписан как чистый JavaScript-твик (tweak.js)\n• Работает в песочнице vIOS и полностью откатывается при удалении",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 3312,
+      "deb": "debs/com.example.batterypercent_2.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.nightshift",
+      "name": "Night Shift",
+      "version": "1.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "moon.stars",
+      "accent": "#ff9f0a",
+      "description": "Applies a warm color filter to SpringBoard at night. Toggle it and pick the warmth.",
+      "changelog": "• Initial release\n• Demonstrates toggle and number options",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [
+        {
+          "key": "enabled",
+          "type": "toggle",
+          "label": "Enable Night Shift",
+          "labelRu": "Включить ночной режим",
+          "default": true
+        },
+        {
+          "key": "warmth",
+          "type": "number",
+          "label": "Warmth, %",
+          "labelRu": "Теплота, %",
+          "default": 35,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "hint": "0 = neutral, 100 = very warm.",
+          "hintRu": "0 — нейтрально, 100 — максимально тепло."
+        }
+      ],
+      "hasScript": true,
+      "nameRu": "Ночной режим",
+      "descriptionRu": "Применяет тёплый цветовой фильтр к SpringBoard. Включается тумблером, яркость настраивается числом.",
+      "changelogRu": "• Первый выпуск\n• Демонстрирует опции toggle и number",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 3285,
+      "deb": "debs/com.example.nightshift_1.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.iconradius",
+      "name": "Icon Corner Radius",
+      "version": "1.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "square.on.square",
+      "accent": "#5856d6",
+      "description": "Changes the corner radius of Home Screen app icons.",
+      "changelog": "• Initial release\n• Demonstrates a number option with min/max/step",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [
+        {
+          "key": "radius",
+          "type": "number",
+          "label": "Corner radius, px",
+          "labelRu": "Радиус скругления, px",
+          "default": 17,
+          "min": 0,
+          "max": 34,
+          "step": 1,
+          "hint": "0 = square icons, 34 = circles.",
+          "hintRu": "0 — квадратные иконки, 34 — круглые."
+        }
+      ],
+      "hasScript": true,
+      "nameRu": "Скругление иконок",
+      "descriptionRu": "Меняет радиус скругления иконок приложений на домашнем экране.",
+      "changelogRu": "• Первый выпуск\n• Демонстрирует числовую опцию с min/max/step",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 2722,
+      "deb": "debs/com.example.iconradius_1.0.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.lockscreennote",
+      "name": "Lock Screen Note",
+      "version": "1.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "note.text",
+      "accent": "#af52de",
+      "description": "Adds your own line of text under the clock on the Lock Screen and Cover Sheet.",
+      "changelog": "• Initial release\n• Demonstrates DOM creation, ctx.observe and cleanup",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "options": [
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Note text",
+          "labelRu": "Текст заметки",
+          "default": "Hello from vIOS",
+          "placeholder": "Hello from vIOS",
+          "maxLength": 40,
+          "hint": "Shown under the lock screen clock. Leave empty to hide.",
+          "hintRu": "Показывается под часами на экране блокировки. Оставьте пустым, чтобы скрыть."
+        }
+      ],
+      "hasScript": true,
+      "nameRu": "Заметка на экране блокировки",
+      "descriptionRu": "Добавляет свою строку текста под часами на экране блокировки и в Cover Sheet.",
+      "changelogRu": "• Первый выпуск\n• Демонстрирует создание DOM-узлов, ctx.observe и очистку",
+      "section": "Tweaks",
+      "updatedAt": "2026-12-29T12:00:00",
+      "size": 3914,
+      "deb": "debs/com.example.lockscreennote_1.0.0_iphoneos-arm64.vdeb"
     }
   ]
 }

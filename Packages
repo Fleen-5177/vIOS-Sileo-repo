@@ -1,28 +1,31 @@
 Package: com.example.customcarrier
-Version: 1.2.0
+Name: Custom Carrier
+Version: 2.0.0
 Architecture: iphoneos-arm64
 Maintainer: vIOS Test Repo
 Section: Tweaks
 Priority: optional
-Installed-Size: 2
+Installed-Size: 4
 Depends: com.opa334.ellekit
-Filename: debs/com.example.customcarrier_1.2.0_iphoneos-arm64.vdeb
-Size: 2393
+Filename: debs/com.example.customcarrier_2.0.0_iphoneos-arm64.vdeb
+Size: 3786
 Description: Replaces the carrier name in Control Center with your own text.
 
 Package: com.example.cleardock
-Version: 1.1.0
+Name: Clear Dock
+Version: 2.0.0
 Architecture: iphoneos-arm64
 Maintainer: vIOS Test Repo
 Section: Tweaks
 Priority: optional
-Installed-Size: 2
+Installed-Size: 3
 Depends: com.opa334.ellekit
-Filename: debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb
-Size: 1735
+Filename: debs/com.example.cleardock_2.0.0_iphoneos-arm64.vdeb
+Size: 3016
 Description: Removes the glass background and shadow from the Home Screen dock.
 
 Package: com.example.jsclock
+Name: JS Clock
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: vIOS Test Repo
@@ -31,10 +34,11 @@ Priority: optional
 Installed-Size: 4
 Depends: com.opa334.ellekit
 Filename: debs/com.example.jsclock_1.0.0_iphoneos-arm64.vdeb
-Size: 4406
+Size: 4194
 Description: A pure JavaScript tweak: replaces the status bar clock with a custom format and time-zone offset.
 
 Package: com.example.coverclock
+Name: Cover Sheet Clock Color
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: vIOS Test Repo
@@ -43,5 +47,109 @@ Priority: optional
 Installed-Size: 5
 Depends: com.opa334.ellekit
 Filename: debs/com.example.coverclock_1.0.0_iphoneos-arm64.vdeb
-Size: 5159
+Size: 4962
 Description: Changes the color of the clock in the Cover Sheet to any CSS color you like.
+
+Package: com.example.noiconlabels
+Name: No Icon Labels
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 2
+Depends: com.opa334.ellekit
+Filename: debs/com.example.noiconlabels_2.0.0_iphoneos-arm64.vdeb
+Size: 2350
+Description: Hides app names under Home Screen icons.
+
+Package: com.example.hidehomebar
+Name: Hide Home Bar
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 2
+Depends: com.opa334.ellekit
+Filename: debs/com.example.hidehomebar_2.0.0_iphoneos-arm64.vdeb
+Size: 2556
+Description: Hides the Home indicator bar on the Home Screen and Lock Screen.
+
+Package: com.example.glowstatus
+Name: Glow Status Bar
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 2
+Depends: com.opa334.ellekit
+Filename: debs/com.example.glowstatus_2.0.0_iphoneos-arm64.vdeb
+Size: 2438
+Description: Adds a soft glow around the status bar icons and text.
+
+Package: com.example.customtime
+Name: Custom Time
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 3
+Depends: com.opa334.ellekit
+Filename: debs/com.example.customtime_2.0.0_iphoneos-arm64.vdeb
+Size: 3221
+Description: Formats the status bar clock with a custom pattern (HH, mm, ss).
+
+Package: com.example.batterypercent
+Name: Battery Percent
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 3
+Depends: com.opa334.ellekit
+Filename: debs/com.example.batterypercent_2.0.0_iphoneos-arm64.vdeb
+Size: 3312
+Description: Shows the battery percentage inside the status bar battery item.
+
+Package: com.example.nightshift
+Name: Night Shift
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 3
+Depends: com.opa334.ellekit
+Filename: debs/com.example.nightshift_1.0.0_iphoneos-arm64.vdeb
+Size: 3285
+Description: Applies a warm color filter to SpringBoard at night. Toggle it and pick the warmth.
+
+Package: com.example.iconradius
+Name: Icon Corner Radius
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 3
+Depends: com.opa334.ellekit
+Filename: debs/com.example.iconradius_1.0.0_iphoneos-arm64.vdeb
+Size: 2722
+Description: Changes the corner radius of Home Screen app icons.
+
+Package: com.example.lockscreennote
+Name: Lock Screen Note
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 4
+Depends: com.opa334.ellekit
+Filename: debs/com.example.lockscreennote_1.0.0_iphoneos-arm64.vdeb
+Size: 3914
+Description: Adds your own line of text under the clock on the Lock Screen and Cover Sheet.

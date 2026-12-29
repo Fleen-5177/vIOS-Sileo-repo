@@ -4,4 +4,4 @@ Suite: stable
 Codename: vios
 Architectures: iphoneos-arm64
 Components: main
-Description: Test Sileo repository for vIOS tweaks
+Description: Test Sileo repository for vIOS tweaks, ready for GitHub Pages.
