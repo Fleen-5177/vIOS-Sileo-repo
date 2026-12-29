@@ -21,3 +21,27 @@ Depends: com.opa334.ellekit
 Filename: debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb
 Size: 1735
 Description: Removes the glass background and shadow from the Home Screen dock.
+
+Package: com.example.jsclock
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 4
+Depends: com.opa334.ellekit
+Filename: debs/com.example.jsclock_1.0.0_iphoneos-arm64.vdeb
+Size: 4406
+Description: A pure JavaScript tweak: replaces the status bar clock with a custom format and time-zone offset.
+
+Package: com.example.coverclock
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: vIOS Test Repo
+Section: Tweaks
+Priority: optional
+Installed-Size: 5
+Depends: com.opa334.ellekit
+Filename: debs/com.example.coverclock_1.0.0_iphoneos-arm64.vdeb
+Size: 5159
+Description: Changes the color of the clock in the Cover Sheet to any CSS color you like.

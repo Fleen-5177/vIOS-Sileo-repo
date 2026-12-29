@@ -8,7 +8,9 @@
   "featured": {
     "hero": "com.example.customcarrier",
     "hot": [
-      "com.example.cleardock"
+      "com.example.cleardock",
+      "com.example.jsclock",
+      "com.example.coverclock"
     ]
   },
   "packages": [
@@ -69,6 +71,107 @@
       "options": [],
       "size": 1735,
       "deb": "debs/com.example.cleardock_1.1.0_iphoneos-arm64.vdeb"
+    },
+    {
+      "id": "com.example.jsclock",
+      "name": "JS Clock",
+      "nameRu": "JS-часы",
+      "version": "1.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "clock",
+      "accent": "#5856d6",
+      "description": "A pure JavaScript tweak: replaces the status bar clock with a custom format and time-zone offset.",
+      "descriptionRu": "Чистый JavaScript-твик: заменяет часы в строке состояния на свой формат и смещение часового пояса.",
+      "changelog": "• Initial release\n• No legacy effects — all logic lives in tweak.js",
+      "changelogRu": "• Первый выпуск\n• Без легаси-эффектов — вся логика в tweak.js",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "effects": [],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "updatedAt": "2026-12-29T12:00:00",
+      "options": [
+        {
+          "key": "format",
+          "type": "select",
+          "label": "Clock format",
+          "labelRu": "Формат часов",
+          "default": "HH:mm",
+          "choices": [
+            {
+              "value": "HH:mm",
+              "label": "24h · HH:mm",
+              "labelRu": "24ч · ЧЧ:мм"
+            },
+            {
+              "value": "HH:mm:ss",
+              "label": "24h · HH:mm:ss",
+              "labelRu": "24ч · ЧЧ:мм:сс"
+            },
+            {
+              "value": "hh:mm",
+              "label": "12h · hh:mm AM/PM",
+              "labelRu": "12ч · чч:мм AM/PM"
+            }
+          ],
+          "hint": "Updates every second in the status bar.",
+          "hintRu": "Обновляется каждую секунду в строке состояния."
+        },
+        {
+          "key": "offsetMinutes",
+          "type": "number",
+          "label": "Time offset, minutes",
+          "labelRu": "Смещение времени, минуты",
+          "default": 0,
+          "min": -720,
+          "max": 720,
+          "step": 15,
+          "hint": "Shift the clock relative to the device time.",
+          "hintRu": "Сдвиг часов относительно времени устройства."
+        }
+      ],
+      "size": 4406,
+      "deb": "debs/com.example.jsclock_1.0.0_iphoneos-arm64.vdeb",
+      "hasScript": true
+    },
+    {
+      "id": "com.example.coverclock",
+      "name": "Cover Sheet Clock Color",
+      "nameRu": "Цвет часов Cover Sheet",
+      "version": "1.0.0",
+      "author": "vIOS Test Repo",
+      "icon": "paintpalette",
+      "accent": "#ff9f0a",
+      "description": "Changes the color of the clock in the Cover Sheet to any CSS color you like.",
+      "descriptionRu": "Меняет цвет часов в Cover Sheet на любой CSS-цвет.",
+      "changelog": "• Initial release\n• Any CSS color: hex, rgb(), hsl(), oklch(), named colors, var()",
+      "changelogRu": "• Первый выпуск\n• Любой CSS-цвет: hex, rgb(), hsl(), oklch(), имена, var()",
+      "depends": [
+        "com.opa334.ellekit"
+      ],
+      "targets": [
+        "com.apple.springboard"
+      ],
+      "effects": [],
+      "updatedAt": "2026-12-29T12:00:00",
+      "options": [
+        {
+          "key": "color",
+          "type": "text",
+          "label": "Clock color",
+          "labelRu": "Цвет часов",
+          "default": "#ffd60a",
+          "placeholder": "#ffd60a",
+          "maxLength": 64,
+          "hint": "Any CSS color: #ffd60a, #f2d, rgb(255 214 10), hsl(48 100% 52%), oklch(0.86 0.17 92), gold, var(--tint).",
+          "hintRu": "Любой CSS-цвет: #ffd60a, #f2d, rgb(255 214 10), hsl(48 100% 52%), oklch(0.86 0.17 92), gold, var(--tint)."
+        }
+      ],
+      "size": 5159,
+      "deb": "debs/com.example.coverclock_1.0.0_iphoneos-arm64.vdeb",
+      "hasScript": true
     }
   ]
 }
